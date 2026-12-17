@@ -1,0 +1,5 @@
+ALTER TABLE paket
+  ADD COLUMN kendaraan_gambar VARCHAR(255) DEFAULT NULL,
+  ADD COLUMN kendaraan_price INT DEFAULT NULL,
+  ADD COLUMN kendaraan_jarak_km DECIMAL(6,2) DEFAULT NULL,
+  ADD COLUMN kendaraan_rating DECIMAL(3,2) DEFAULT NULL;

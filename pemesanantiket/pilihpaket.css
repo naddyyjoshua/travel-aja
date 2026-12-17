@@ -1,0 +1,225 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+/* ================= VARIABLES ================= */
+:root {
+    --body-color: #EAE2DD;
+    --text-color: #fff;
+}
+
+/* ================= HTML & BODY ================= */
+html,body {
+    height: 100%;
+    background: var(--body-color);
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #539BBD;
+    padding: 25px 20px;
+    border-radius: 0 25px 25px 0;
+    color: var(--text-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto; /* scrollable jika konten banyak */
+}
+
+/* ================= TITLE ================= */
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* ================= LINKS ================= */
+.sidebar a {
+    display: block;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.sidebar a:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+/* ================= DROPDOWN ================= */
+.has-submenu input {
+    display: none;
+}
+
+.dropdown {
+    display: block;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+.dropdown:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+/* ================= SUBMENU ================= */
+.has-submenu .sub-menu {
+    max-height: 0;
+    overflow: hidden;
+    margin-left: 20px;
+    transition: max-height 0.3s ease;
+}
+
+.has-submenu input:checked ~ .sub-menu {
+    max-height: 200px; /* lebih fleksibel */
+}
+
+.sub-menu a {
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.sub-menu a:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+/* ================= SIDEBAR FOOTER ================= */
+.sidebar-footer {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    right: 20px;
+}
+
+/* ================= MAIN CONTENT ================= */
+.main-content {
+    margin-left: 260px;
+    padding: 40px;
+    padding-top: 80px;
+    min-height: 100vh;
+}
+
+/* ================= CARD ================= */
+.card {
+   
+    border-radius: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* ================= BUTTON ================= */
+.btn-hover:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.btn-pesan {
+    background-color: #71A9C3;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.btn-pesan:hover {
+    background-color: #7997A9;
+}
+
+/* ================= TABLE ================= */
+.table-header-separator {
+    border-bottom: 1px solid #3f3232;
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.data-row:not(:last-child) {
+    border-bottom: 1px solid #000000;
+}
+
+/* ================= SUMMARY ================= */
+.summary-content {
+    display: none;
+}
+
+/* Paket summary tampil sesuai radio */
+#pkg1_radio:checked ~ .summary-card .pkg1-summary,
+#pkg2_radio:checked ~ .summary-card .pkg2-summary,
+#pkg3_radio:checked ~ .summary-card .pkg3-summary,
+#pkg4_radio:checked ~ .summary-card .pkg4-summary {
+    display: block;
+}
+
+#pkg1_radio:checked + label[for="pkg1_radio"],
+#pkg2_radio:checked + label[for="pkg2_radio"],
+#pkg3_radio:checked + label[for="pkg3_radio"],
+#pkg4_radio:checked + label[for="pkg4_radio"] {
+    background-color: #539bbdd1;
+    box-shadow: 0 0 0 2px #f4f4f4, 0 0 0 4px #539bbdd1;
+}
+
+/* ================= MAIN CONTENT ================= */
+.main-content {
+    margin-left: 260px;
+    padding: 40px;
+    padding-top: 80px;
+    min-height: 100vh;
+}
+
+/* ================= CARD ================= */
+.card {
+    border: 1px solid #000000;
+    border-radius: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* ================= BUTTON ================= */
+.btn-hover:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.btn-pesan {
+    background-color: #71A9C3;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.btn-pesan:hover {
+    background-color: #7997A9;
+}
+
+/* ================= TABLE ================= */
+.table-header-separator {
+    border-bottom: 1px solid #000000;
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.data-row:not(:last-child) {
+    border-bottom: 1px solid #000000;
+}
+
+/* ================= SUMMARY ================= */
+.summary-content {
+    display: none;
+}
+
+/* Paket summary tampil sesuai radio */
+#pkg1_radio:checked ~ .summary-card .pkg1-summary,
+#pkg2_radio:checked ~ .summary-card .pkg2-summary,
+#pkg3_radio:checked ~ .summary-card .pkg3-summary,
+#pkg4_radio:checked ~ .summary-card .pkg4-summary {
+    display: block;
+}
+
+#pkg1_radio:checked + label[for="pkg1_radio"],
+#pkg2_radio:checked + label[for="pkg2_radio"],
+#pkg3_radio:checked + label[for="pkg3_radio"],
+#pkg4_radio:checked + label[for="pkg4_radio"] {
+    background-color: #539bbdd1;
+    box-shadow: 0 0 0 2px #f4f4f4, 0 0 0 4px #539bbdd1;
+}

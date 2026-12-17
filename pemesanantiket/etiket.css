@@ -1,0 +1,116 @@
+/* RESET & ROOT (DARI KODE KAMU) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+:root {
+    --sidebar-width: 260px;
+    --main-bg: #EAE2DD;
+    --sidebar-color: #539BBD;
+    --text-color: #fff;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    background: var(--main-bg);
+    overflow-x: hidden;
+}
+
+/* SIDEBAR — TIDAK DIUBAH */
+.sidebar {
+    width: var(--sidebar-width);
+    height: 100vh;
+    background: var(--sidebar-color);
+    padding: 25px 20px;
+    border-radius: 0 25px 25px 0;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.sidebar a,
+.dropdown {
+    display: block;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+.sidebar a:hover,
+.dropdown:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.has-submenu input {
+    display: none;
+}
+
+.sub-menu {
+    max-height: 0;
+    overflow: hidden;
+    margin-left: 20px;
+    transition: max-height .3s ease;
+}
+
+.has-submenu input:checked~.sub-menu {
+    max-height: 150px;
+}
+
+.sidebar-footer {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    right: 20px;
+}
+
+/* ================= MAIN CONTENT ================= */
+.content {
+    margin-left: var(--sidebar-width);
+    padding: 40px;
+    background: #efe9e3;
+    min-height: 100vh;
+}
+
+.content h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ================= TICKET ================= */
+.ticket-card {
+    background: #efe9e3;
+    border: 1px solid #555;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.ticket-card h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.ticket-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 10px;
+    column-gap: 30px;
+}
+
+.ticket-grid span:nth-child(odd) {
+    font-weight: bold;
+}

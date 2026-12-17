@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan Tiket</title>
+    <link rel="stylesheet" href="pemesanantiket.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <h2>Travel Aja</h2>
+            <a href="../dasboard/dasboard.html">Beranda</a>
+            <a href="destinasi.html">Destinasi</a>
+
+            <li class="has-submenu">
+                <input type="checkbox" id="toggle-submenu">
+                <label for="toggle-submenu" class="dropdown">Riwayat Pesanan ▾</label>
+
+                <ul class="sub-menu">
+                    <li><a href="#">Transaksi</a></li>
+                </ul>
+            </li>
+            <div class="sidebar-footer">
+                <a href="../loginpage/login.html" class="logout-button">Logout</a>
+            </div>
+        </div>
+
+        <main class="content">
+            <h1>PEMESANAN TIKET</h1>
+
+            <form action="../pemesanantiket/etiket.html" method="post">
+
+                <section class="card">
+                    <div class="row">
+                        <span>Nama Lengkap</span>
+                        <p><input type="text" class="input" required></p>
+                    </div>
+
+                    <div class="row">
+                        <span>Email</span>
+                        <p><input type="email" class="input" required></p>
+                    </div>
+
+                    <div class="row">
+                        <span>Nomor KTP</span>
+                        <p><input type="text" class="input"></p>
+                    </div>
+
+                    <div class="row">
+                        <span>Nomor Telepon</span>
+                        <p><input type="text" class="input"></p>
+                    </div>
+
+                    <div class="row">
+                        <span>Tujuan</span>
+                        <p>
+                            <select class="input">
+                                <option>Pilih Tujuan</option>
+                                <option>Candi Prambanan</option>
+                                <option>Kawah Putih</option>
+                                <option>Dufan</option>
+                            </select>
+                        </p>
+                    </div>
+
+                    <div class="row">
+                        <span>Tanggal Keberangkatan</span>
+                        <p><input type="date" class="input small"></p>
+                    </div>
+
+                    <div class="row">
+                        <span>Jam Keberangkatan</span>
+                        <p><input type="time" class="input small"></p>
+                    </div>
+
+                    <div class="row">
+                        <span>Check In</span>
+                        <p><input type="date" class="input small"></p>
+                    </div>
+
+                    <div class="row">
+                        <span>Check Out</span>
+                        <p><input type="date" class="input small"></p>
+                    </div>
+                </section>
+
+                <section class="card">
+                    <h3>Total</h3>
+                    <div class="row"><span>Total Pesanan</span>
+                        <p>Rp 1.350.000</p>
+                    </div>
+                    <div class="row"><span>Voucher Diskon</span>
+                        <p>-Rp 206.000</p>
+                    </div>
+                    <div class="row total"><span>Total Pembayaran</span>
+                        <p>Rp 1.144.000</p>
+                    </div>
+                </section>
+
+                <div class="voucher-dropdown relative mb-4">
+                    <input type="checkbox" id="voucher-toggle" class="voucher-toggle-checkbox" hidden>
+
+                    <label for="voucher-toggle"
+                        class="voucher-toggle-label block p-3 bg-gray-50 border border-gray-200 rounded-xl hover:bg-gray-100 transition duration-150">
+                        <div class="flex justify-between items-center font-bold text-indigo-600">
+                            <span>Voucher ▾</span>
+                        </div>
+                    </label>
+
+                    <div
+                        class="voucher-options absolute w-full z-10 bg-white border border-indigo-200 rounded-xl shadow-lg mt-2 p-2">
+                        <label class="voucher-item text-gray-700">
+                            <input type="radio" name="selected_voucher" value="DISCOUNT20" checked>
+                            <img src="../images/pemesanantiket/voucherkp.png" alt="Voucher Kawah Putih">
+                        </label>
+                        <label class="voucher-item text-gray-700">
+                            <input type="radio" name="selected_voucher" value="FREEBIE">
+                            <img src="../images/pemesanantiket/voucherdf.png" alt="Voucher Dufan">
+                        </label>
+                    </div>
+                </div>
+
+                <section class="card">
+                    <h3>Metode Pembayaran</h3>
+                    <label><input type="radio" name="pay"> DANA</label><br>
+                    <label><input type="radio" name="pay"> ShopeePay</label><br>
+                    <label><input type="radio" name="pay"> OVO</label><br><br>
+
+                    <a href="etiket.html" class="confirm" style="display:block; text-align:center;">
+                        Konfirmasi
+                    </a>
+
+                </section>
+
+            </form>
+        </main>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif
+}
+
+html, body {
+    height: 100vh;
+    background: var(--body-color);
+    overflow: hidden;/* WAJIB BIAR LAYAR FIX */
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #539BBD;
+    padding: 25px 20px;
+    border-radius: 0 25px 25px 0;
+    color: white;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    overflow: hidden;
+    /* ⬅ sidebar tidak scroll */
+}
+
+/* --- MENU WRAPPER --- */
+.menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    overflow: hidden;
+    /* submenu tidak boleh memanjang keluar */
+}
+
+/* TITLE */
+.sidebar h2 {
+    color: var(--text-color);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* LINK UTAMA */
+.sidebar a {
+    display: block;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: none;
+}
+
+.sidebar a:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+/* CHECKBOX */
+.has-submenu input {
+    display: none;
+}
+
+/* BUTTON DROPDOWN */
+.dropdown {
+    display: block;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: none;
+    color: var(--text-color);
+    text-align: left;
+}
+
+.dropdown:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+/* SUBMENU – DEFAULT TERTUTUP */
+.sub-menu {
+    max-height: 0;
+    overflow: hidden;
+    margin-left: 20px;
+    transition: max-height .3s ease;
+}
+
+/* SUBMENU TERBUKA */
+.has-submenu input:checked~.sub-menu {
+    max-height: 150px;
+    /* ⬅ batas aman agar sidebar tidak memanjang */
+}
+
+/* SUBMENU ITEM */
+.sub-menu a {
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.sub-menu a:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+/* FOOTER */
+.sidebar-footer {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    right: 20px;
+}
+
+/* CONTENT */
+.main-content {
+    margin-left: 260px;
+    padding: 40px;
+}
+
+/* VARIABLES */
+:root {
+    --body-color: #ffffff;
+    --sidebar-color: #333;
+    --text-color: #fff;
+}

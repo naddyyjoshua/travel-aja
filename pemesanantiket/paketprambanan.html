@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Aja - Pilih Paket</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pilihpaket.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>Travel Aja</h2>
+        <a href="../dasboard/dasboard.html">Beranda</a>
+        <a href="../destinasi/awal.html">Destinasi</a>
+
+        <li class="has-submenu">
+            <input type="checkbox" id="toggle-submenu">
+            <label for="toggle-submenu" class="dropdown">Riwayat Pesanan ▾</label>
+
+            <ul class="sub-menu">
+                <li><a href="#">Transaksi</a></li>
+            </ul>
+        </li>
+        <div class="sidebar-footer">
+            <a href="../loginpage/login.html" class="logout-button">Logout</a>
+        </div>
+    </div>
+
+    <main class="main-content p-4 md:p-10">
+
+        <input type="radio" id="pkg1_radio" name="selected_package" class="hidden" checked>
+        <input type="radio" id="pkg2_radio" name="selected_package" class="hidden">
+        <input type="radio" id="pkg3_radio" name="selected_package" class="hidden">
+        <input type="radio" id="pkg4_radio" name="selected_package" class="hidden">
+
+        <header class="mb-8 flex items-center justify-between">
+            <h2 class="text-3xl font-bold text-gray-800">Pilih Paket Candi Prambanan</h2>
+        </header>
+
+        <div class="card p-6 mb-8">
+            <h3 class="text-xl font-bold text-gray-800 mb-6">Pilih Paket</h3>
+
+            <div class="table-header-separator hidden md:flex text-sm font-semibold text-gray-800">
+                <div class="flex-grow min-w-0 pr-4">Paket</div>
+                <div class="w-24 text-center">Kuota</div>
+                <div class="w-32 text-right">Harga</div>
+                <div class="w-20 ml-4"> </div>
+            </div>
+
+            <div id="package-table" class="space-y-0">
+
+                <!-- Paket 1 -->
+                <div
+                    class="data-row flex flex-col md:flex-row items-center p-3 hover:bg-gray-50 transition duration-150">
+
+                    <div class="flex-grow min-w-0 pr-4">
+                        <p class="font-bold text-gray-800">Paket 1</p>
+                        <p class="text-sm text-gray-600 truncate">Tiket Destinasi, Hotel Deluxe, Kereta Ekonomi</p>
+                    </div>
+
+                    <div class="w-24 text-center py-2 md:py-0">
+                        <p class="text-sm text-gray-700">1 Orang</p>
+                    </div>
+
+                    <div class="w-32 text-right py-2 md:py-0 font-bold text-gray-800">
+                        Rp 1.350.000
+                    </div>
+
+
+                    <div class="w-full md:w-20 ml-0 md:ml-4 mt-2 md:mt-0">
+                        <label for="pkg1_radio"
+                            class="block w-full btn-pesan text-white py-2 rounded-xl btn-hover transition duration-150 text-sm font-semibold text-center">Pesan</label>
+                    </div>
+                </div>
+
+                <!-- Paket 2 -->
+                <div
+                    class="data-row flex flex-col md:flex-row items-center p-3 hover:bg-gray-50 transition duration-150">
+                    <div class="flex-grow min-w-0 pr-4">
+                        <p class="font-bold text-gray-800">Paket 2</p>
+                        <p class="text-sm text-gray-600 truncate">Tiket Destinasi, Hotel Executive, Kereta Executive</p>
+                    </div>
+                    <div class="w-24 text-center py-2 md:py-0">
+                        <p class="text-sm text-gray-700">1 Orang</p>
+                    </div>
+                    <div class="w-32 text-right py-2 md:py-0 font-bold text-gray-800">
+                        Rp 1.790.000
+                    </div>
+                    <div class="w-full md:w-20 ml-0 md:ml-4 mt-2 md:mt-0">
+                        <label for="pkg2_radio"
+                            class="block w-full btn-pesan text-white py-2 rounded-xl btn-hover transition duration-150 text-sm font-semibold text-center">Pesan</label>
+                    </div>
+                </div>
+
+
+                <!-- Paket 3 -->
+                <div
+                    class="data-row flex flex-col md:flex-row items-center p-3 hover:bg-gray-50 transition duration-150">
+                    <div class="flex-grow min-w-0 pr-4">
+                        <p class="font-bold text-gray-800">Paket 3</p>
+                        <p class="text-sm text-gray-600 truncate">Tiket Destinasi, Hotel Deluxe, Bus Ekonomi</p>
+                    </div>
+                    <div class="w-24 text-center py-2 md:py-0">
+                        <p class="text-sm text-gray-700">2 Orang</p>
+                    </div>
+                    <div class="w-32 text-right py-2 md:py-0 font-bold text-gray-800">
+                        Rp 1.270.000
+                    </div>
+                    <div class="w-full md:w-20 ml-0 md:ml-4 mt-2 md:mt-0">
+                        <label for="pkg3_radio"
+                            class="block w-full btn-pesan text-white py-2 rounded-xl btn-hover transition duration-150 text-sm font-semibold text-center">Pesan</label>
+                    </div>
+                </div>
+
+
+                <!-- Paket 4 -->
+                <div
+                    class="data-row flex flex-col md:flex-row items-center p-3 hover:bg-gray-50 transition duration-150">
+                    <div class="flex-grow min-w-0 pr-4">
+                        <p class="font-bold text-gray-800">Paket 4</p>
+                        <p class="text-sm text-gray-600 truncate">Tiket Destinasi, Hotel Executive, Bus Executive</p>
+                    </div>
+                    <div class="w-24 text-center py-2 md:py-0">
+                        <p class="text-sm text-gray-700">2 Orang</p>
+                    </div>
+                    <div class="w-32 text-right py-2 md:py-0 font-bold text-gray-800">
+                        Rp 1.630.000
+                    </div>
+                    <div class="w-full md:w-20 ml-0 md:ml-4 mt-2 md:mt-0">
+                        <label for="pkg4_radio"
+                            class="block w-full btn-pesan text-white py-2 rounded-xl btn-hover transition duration-150 text-sm font-semibold text-center">Pesan</label>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="card p-6 mt-8 summary-card">
+            <p class="text-xl font-bold text-gray-800 mb-4">Rincian :</p>
+            <div id="summary-items" class="text-sm text-gray-600 space-y-1 mb-6">
+
+                <p class="summary-content pkg1-summary font-semibold text-gray-700">
+                    Paket 1 (Hotel Deluxe, Kereta Ekonomi) - Rp 1.350.000
+                </p>
+                <p class="summary-content pkg2-summary font-semibold text-gray-700">
+                    Paket 2 (Hotel Executive, Kereta Executive) - Rp 1.790.000
+                </p>
+                <p class="summary-content pkg3-summary font-semibold text-gray-700">
+                    Paket 3 (Hotel Deluxe, Bus Ekonomi) - Rp 1.270.000
+                </p>
+                <p class="summary-content pkg4-summary font-semibold text-gray-700">
+                    Paket 4 (Hotel Executive, Bus Executive) - Rp 1.630.000
+                </p>
+
+            </div>
+            <a href="../pemesanantiket/pemesanantiket.html" class="block">
+                <button
+                    class="w-full bg-blue-500 text-white py-3 rounded-xl btn-hover transition duration-150 font-bold">
+                    Konfirmasi Pembayaran
+                </button>
+            </a>
+
+        </div>
+
+    </main>
+</body>
+
+</html>

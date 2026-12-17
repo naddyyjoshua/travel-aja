@@ -1,0 +1,120 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+/* Background full screen */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: url("../images/login.png") no-repeat center center/cover;
+    padding: 40px 60px;
+}
+
+/* ================= LEFT TEXT ================= */
+.Travel {
+    max-width: 40%;
+    color: white;
+}
+
+.Travel h1 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.1;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 20px;
+}
+
+.Travel h2 {
+    font-size: 18px;
+    font-weight: 300;
+    color: #eaeaea;
+    line-height: 1.4;
+    max-width: 420px;
+}
+
+/* ================= RIGHT CARD ================= */
+.wrapper {
+    background: rgba(0, 0, 0, 0.45); /* semi transparent */
+    backdrop-filter: blur(5px);
+    padding: 35px;
+    width: 380px;
+    border-radius: 35px;
+    color: white;
+}
+
+.wrapper h1 {
+    font-size: 38px;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Input container */
+.input-box {
+    margin-bottom: 18px;
+}
+
+/* Label */
+.input-box label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+/* Input styling */
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    border: none;
+    outline: none;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #5ab8f7;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #3ea6ee;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    body {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        gap: 30px;
+    }
+
+    .Travel {
+        max-width: 100%;
+    }
+
+    .Travel h1 {
+        font-size: 48px;
+    }
+
+    .wrapper {
+        width: 100%;
+        max-width: 380px;
+    }
+}
+

@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+:root {
+    --body-color: #EAE2DD;
+    --sidebar-color: #333;
+    --text-color: #fff;
+}
+
+html, body {
+    height: 100vh;
+    background: var(--body-color);
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+.sidebar {
+    width: 260px;
+    min-height: 100%;
+    background: #539BBD;
+    padding: 25px 20px;
+    border-radius: 0 25px 25px 0;
+    color: white;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    color: var(--text-color);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: hidden;
+}
+
+.sidebar a {
+    display: block;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: none;
+}
+
+.sidebar a:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.has-submenu input {
+    display: none;
+}
+
+.dropdown {
+    display: block;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: none;
+    color: var(--text-color);
+    text-align: left;
+}
+
+.dropdown:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.sub-menu {
+    max-height: 0;
+    overflow: hidden;
+    margin-left: 20px;
+    transition: max-height .3s ease;
+}
+
+.has-submenu input:checked~.sub-menu {
+    max-height: 150px;
+}
+
+.sub-menu a {
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.sub-menu a:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-footer {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    right: 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #EAE2DD;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar-footer {
+    position: absolute;
+    bottom: 20px;
+    width: calc(100% - 40px);
+    text-align: center;
+
+}
+
+.logout-button {
+    text-align: left;
+    background: none;
+    font-weight: 500;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.logout-button:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.content {
+    flex: 1;
+    padding: 30px;
+}
+
+.card {
+    background: #faf6f3d5;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.input {
+    width: 220px;
+    padding: 6px;
+}
+
+.small {
+    width: 150px;
+}
+
+.confirm {
+    padding: 10px 20px;
+    background: #1e90ff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.voucher-dropdown {
+    position: relative;
+}
+
+.voucher-toggle-checkbox:checked~.voucher-options {
+    max-height: 300px;
+    opacity: 1;
+    padding-top: 8px;
+    visibility: visible;
+}
+
+.voucher-toggle-checkbox:checked~.voucher-toggle-label .voucher-icon {
+    transform: rotate(180deg);
+}
+
+.voucher-options {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    visibility: hidden;
+    width: 100%;
+    z-index: 10;
+    background-color: #faf6f3d5;
+    border: 1px solid #faf6f3d5;
+    border-radius: 8px;
+    margin-top: 8px;
+    padding: 0 0 8px 0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+}
+
+.voucher-toggle-label {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background: #faf6f3d5;
+    /* Warna latar belakang baru */
+    border: 1px solid #faf6f3d5;
+    /* Border warna baru */
+    border-radius: 10px;
+    font-weight: bold;
+    color: #000000;
+    /* Warna teks baru */
+    transition: background 0.2s;
+}
+
+.voucher-toggle-label:hover {
+    background: #0000003f;
+}
+
+.voucher-icon {
+    transition: transform 0.3s ease;
+}
+
+.voucher-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    cursor: pointer;
+    color: #333;
+    transition: background-color 0.15s;
+}
+
+.voucher-item:hover {
+    background-color: #f1f5f9;
+}
+
+.voucher-item input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #1e90ff;
+}
+
+.voucher-item span {
+    font-weight: normal;
+}
+
+.voucher-options .border-t {
+    border-top: 1px solid #eee;
+    margin: 8px 0;
+}
+
+.voucher-item img {
+    width: 300px;
+    height: auto;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.voucher-item img {
+    width: 300px;
+    height: auto;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+/* Biar dropdown nggak motong isi */
+.voucher-options{
+  overflow: visible;
+}
+
+/* Rapihin item voucher */
+.voucher-item{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* Sembunyikan radio asli (yang sering kepotong) */
+.voucher-item input[type="radio"]{
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Radio custom */
+.voucher-item::before{
+  content: "";
+  width: 18px;
+  height: 18px;
+  border: 2px solid #6b7280;   /* abu */
+  border-radius: 999px;
+  flex: 0 0 18px;
+  box-sizing: border-box;
+}
+
+/* Saat dipilih */
+.voucher-item:has(input[type="radio"]:checked)::before{
+  border-color: #4f46e5;        /* indigo */
+  background: radial-gradient(circle at center, #4f46e5 0 55%, transparent 56%);
+}
+
+/* Hover biar enak */
+.voucher-item:hover{
+  background: #f3f4f6;
+}
+
+/* Gambar voucher jangan bikin layout aneh */
+.voucher-item img{
+  height: 64px;
+  width: 100%;
+  max-width: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+}
